@@ -1,6 +1,6 @@
 # Hi there, I'm Prakash Singh Bisht 👋
 
-### Lead SDET | Senior QA Automation Architect (Playwright • TypeScript • Mobile & API • JMeter • CI/CD • AI-Driven QE)
+### Lead SDET | Senior QA Automation Architect (Playwright • JavaScript • Mobile & API • JMeter • CI/CD • AI-Driven QE)
 
 [LinkedIn](https://www.google.com/search?q=https://www.linkedin.com/in/prakash-bisht-8b639b23/)
 [](mailto:prakashbisht1990@gmail.com)
